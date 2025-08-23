@@ -15,7 +15,7 @@
 
 * [zyli5313/matching](https://github.com/zyli5313/matching)
 * [How I created an Order Matching Engine](https://medium.com/@nishant19072003/how-i-created-an-order-matching-engine-33e0669be77a)
-
+* [order book](https://serious-lynx-a67.notion.site/Order-Book-38158d30a1f8415f9823f2c7d7e5d5a1)
 ---
 
 ## 2️⃣ 進階級：效能優化 + 多執行緒
