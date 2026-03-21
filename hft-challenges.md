@@ -1,7 +1,3 @@
-資料都收集齊了，來整理成一份完整的參考文件。以下是從網路收集的類似題目內容整理，分為 10 道挑戰的詳細說明。
-
----
-
 ## Challenge 01 & 02：Order Book / Multi-Symbol Order Book
 
 **背景**：你有一筆繼承的錢，想買某支股票。你可以掛一個 limit order：「以最高 $30 的價格買入 100 股」。所有掛在市場上的買賣委託集合，稱為 limit order book（委託簿）。市場會即時通知你委託簿的變動，每則訊息要嘛新增一筆委託，要嘛減少某筆委託的量（可能移除）。
@@ -97,6 +93,9 @@ High Frequency FIX Parser 的設計準則：直接在 I/O buffer 上做 parsing�
 ---
 
 讓我用一張圖總結這 10 道題目的核心技術關係：---
+
+<img width="80%" viewBox="0 0 680 520" alt="image" src="https://github.com/user-attachments/assets/df01400a-c4db-4f5c-88f2-0312a97d63c7" />
+
 
 **學習建議**（難度遞增順序）：
 
