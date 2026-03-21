@@ -105,3 +105,10 @@ High Frequency FIX Parser 的設計準則：直接在 I/O buffer 上做 parsing�
 4. **07/08 HashMap** 建議從 open addressing + linear probing 開始自己實作，再和 `absl::flat_hash_map` 比較
 5. **09/10 FIX** 需要先了解 FIX 協議格式，推薦看 [[hffix](https://github.com/jamesdbrock/hffix)](https://github.com/jamesdbrock/hffix) 的原始碼
 6. **03 Event Scheduler** 和 **11 Rolling Counter** 是最考驗系統設計功力的題目
+
+**參考資料**
+- [Implementing a C-level Orderbook in Python](https://www.research.hangukquant.com/p/implementing-a-c-level-orderbook)
+- [orderbook - Order Book Programming Problem](https://github.com/panaali/orderbook)
+- [Sliding Window Rate Limiting - Design and Implementation](https://arpitbhayani.me/blogs/sliding-window-ratelimiter/)
+- [Diagramming System Design: Rate Limiters](https://www.codesmith.io/blog/diagramming-system-design-rate-limiters)
+- [Optimizing a ring buffer for throughput](https://rigtorp.se/ringbuffer/)
