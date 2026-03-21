@@ -112,3 +112,8 @@ High Frequency FIX Parser 的設計準則：直接在 I/O buffer 上做 parsing�
 - [Sliding Window Rate Limiting - Design and Implementation](https://arpitbhayani.me/blogs/sliding-window-ratelimiter/)
 - [Diagramming System Design: Rate Limiters](https://www.codesmith.io/blog/diagramming-system-design-rate-limiters)
 - [Optimizing a ring buffer for throughput](https://rigtorp.se/ringbuffer/)
+- [Limit Order Book Implementation for Low Latency Trading (in C++)](https://alexabosi.wordpress.com/2014/08/28/limit-order-book-implementation-for-low-latency-trading-in-c/)
+- [Limit Order Book (LOB) Engine — C++20](https://github.com/mansoor-mamnoon/limit-order-book)
+- [Ratas - A hierarchical timer wheel](https://github.com/jsnell/ratas)
+- [Lock Free Data Structures](https://github.com/BagritsevichStepan/lock-free-data-structures)
+- [Seqlock.h](https://github.com/rigtorp/Seqlock)
